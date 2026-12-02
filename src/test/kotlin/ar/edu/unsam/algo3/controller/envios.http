@@ -1,0 +1,6 @@
+### 1. Ver qué IDs hay cargados
+GET http://localhost:9000/envioPage
+
+### 2. Probar el PATCH con un ID existente
+PATCH http://localhost:9000/envioPage/1/entregar
+

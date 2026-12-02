@@ -1,0 +1,44 @@
+### Listar todos
+GET http://localhost:9000/transportistas
+
+### Traer uno
+GET http://localhost:9000/transportistas/1
+
+### Crear
+POST http://localhost:9000/transportistas
+Content-Type: application/json
+
+{
+  "nombre": "Vía Cargo",
+  "telefono": "0810-555-1234",
+  "cobertura": ["Centro", "Cuyo"],
+  "activo": true
+}
+
+### Crear uno repetido (tiene que dar 400)
+POST http://localhost:9000/transportistas
+Content-Type: application/json
+
+{
+  "nombre": "andreani",
+  "telefono": "0000",
+  "cobertura": ["CABA"],
+  "activo": true
+}
+
+### Actualizar
+PUT http://localhost:9000/transportistas/2
+Content-Type: application/json
+
+{
+  "nombre": "OCA Express",
+  "telefono": "0810-999-6222",
+  "cobertura": ["Nacional", "Patagonia"],
+  "activo": true
+}
+
+### Borrar
+DELETE http://localhost:9000/transportistas/3
+
+### Traer uno que no existe (tiene que dar 404)
+GET http://localhost:9000/transportistas/999
